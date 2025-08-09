@@ -1,0 +1,18 @@
+<!--usar atajo html5-->
+
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaft.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+</head>
+
+<body>
+<p>Hola Paciente <span th:text="${patientName}"></span> <span th:text="${patientLastName}"></span></p>
+
+<p>Hola Odontólogo <span th:text="${dentistName}"/> <span th:text="${dentistLastName}"/>.
+    Su mátricula es: <span th:text="${registration}"/></p>
+</body>
+
+</html>

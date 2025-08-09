@@ -1,0 +1,54 @@
+2025-03-20 00:08:57.623183-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:08:57.682320-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID=? [42104-232]
+2025-03-20 00:10:12.683526-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:10:12.738375-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID=? [42104-232]
+2025-03-20 00:14:32.953497-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:14:33.005359-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID=? [42104-232]
+2025-03-20 00:16:19.595421-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:16:19.654980-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID=? [42104-232]
+2025-03-20 00:17:54.265824-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:17:54.318685-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID=? [42104-232]
+2025-03-20 00:21:58.740458-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:21:58.792291-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID=? [42104-232]
+2025-03-20 00:27:51.270084-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:27:51.361874-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID=? [42104-232]
+2025-03-20 00:30:41.314359-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:30:41.389461-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID= ? [42104-232]
+2025-03-20 00:31:41.916429-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PATIENTS" not found (this database is empty); SQL statement:
+SELECT * FROM PATIENTS WHERE EMAIL=? [42104-232]
+2025-03-20 00:31:41.961370-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "DENTISTS" not found (this database is empty); SQL statement:
+SELECT * FROM DENTISTS WHERE ID= ? [42104-232]
